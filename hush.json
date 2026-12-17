@@ -1,10 +1,10 @@
 {
-    "version": "0.3.5",
+    "version": "0.3.6",
     "description": "Compact, rounded, customisable popups for Windows notifications",
     "homepage": "https://github.com/MxthThunder/Hush",
     "license": "MIT",
-    "url": "https://github.com/MxthThunder/Hush/releases/download/v0.3.5/hush.exe",
-    "hash": "be39f08798aadc91509984382a9e980b39e9295b287d77c01336e6868517d9d3",
+    "url": "https://github.com/MxthThunder/Hush/releases/download/v0.3.6/hush.exe",
+    "hash": "57076ce5555f61a05c0787f4ebd93a341a49f81da0a6274fc85d73aca1ab4ccc",
     "bin": "hush.exe",
     "shortcuts": [
         [
